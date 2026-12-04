@@ -4,7 +4,7 @@ WorkBoard Local Job Board
 Author
 ------
 Abishn Rajalogachandran 100982675
-[Partner Full name] [Student Number]
+Jammie Coelho 100909899
 
 TL;DR
 -----
